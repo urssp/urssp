@@ -2,10 +2,12 @@ name: Update Live GitHub Stats
 
 on:
   schedule:
-    - cron: '0 */12 * * *' # Har 12 ghante mein auto-update hoga
-  workflow_dispatch:       # Manual run button enable karne ke liye
+    - cron: '0 */12 * * *'
+  workflow_dispatch:
   push:
     branches: [ main, master ]
+    paths:
+      - '.github/workflows/update-stats.yml'
 
 permissions:
   contents: write
@@ -22,7 +24,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: urssp
         run: |
-          node -e '
+          cat << 'EOF' > generate.js
           const fs = require("fs");
 
           async function generate() {
@@ -60,11 +62,15 @@ jobs:
             });
 
             const json = await res.json();
+            if (json.errors || !json.data || !json.data.user) {
+              console.error("GraphQL Error:", JSON.stringify(json, null, 2));
+              process.exit(1);
+            }
+
             const user = json.data.user;
             const calendar = user.contributionsCollection.contributionCalendar;
             const totalContribs = calendar.totalContributions;
 
-            // Current & Longest Streak calculation
             const days = calendar.weeks.flatMap(w => w.contributionDays);
             let longest = 0, temp = 0;
             for (const d of days) {
@@ -81,7 +87,6 @@ jobs:
               else if (i < days.length - 1) break;
             }
 
-            // Stars & Top Languages calculation
             let stars = 0;
             const langMap = {};
             for (const repo of user.repositories.nodes) {
@@ -105,18 +110,18 @@ jobs:
 
             let barX = 32;
             const barWidth = 696;
-            const barRects = topLangs.map(l => {
+            const barRects = topLangs.length > 0 ? topLangs.map(l => {
               const w = Math.max(8, (parseFloat(l.pct) / 100) * barWidth);
               const rect = `<rect x="${barX.toFixed(1)}" y="182" width="${w.toFixed(1)}" height="10" fill="${l.color}"/>`;
               barX += w;
               return rect;
-            }).join("\n    ");
+            }).join("\n    ") : `<rect x="32" y="182" width="696" height="10" fill="#61dafb"/>`;
 
-            const legendItems = topLangs.map((l, idx) => {
+            const legendItems = topLangs.length > 0 ? topLangs.map((l, idx) => {
               const lx = 32 + idx * 175;
               return `<circle cx="${lx}" cy="212" r="5" fill="${l.color}"/>
   <text x="${lx + 12}" y="216" font-family="Courier New, monospace" font-size="12" font-weight="bold" fill="#c9d1d9">${l.name} (${l.pct}%)</text>`;
-            }).join("\n  ");
+            }).join("\n  ") : `<text x="32" y="216" font-family="Courier New, monospace" font-size="12" fill="#8b949e">No public language data yet</text>`;
 
             const svg = `<svg width="760" height="245" viewBox="0 0 760 245" xmlns="http://www.w3.org/2000/svg">
   <defs>
@@ -165,12 +170,17 @@ jobs:
             fs.writeFileSync("stats-card.svg", svg);
           }
           generate();
-          '
+          EOF
+          node generate.js
+          rm generate.js
 
       - name: Save updated SVG to repo
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add stats-card.svg
-          git diff --staged --quiet || git commit -m "chore: update live stats"
-          git push
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update live stats"
+            git pull --rebase
+            git push
+          fi
