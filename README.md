@@ -1,3 +1,9 @@
+---
+
+<div align="center">
+  <img src="./desk-monitor.svg" alt="Welcome to Shyam Sundar GitHub Profile" width="100%" />
+</div>
+
 # 💫 About Me:
 About Me: Tech enthusiast & developer turning ideas into clean, interactive code.<br>Currently Working On: Building responsive web projects and sharpening core coding skills.<br>Collaborate On: Open-source web apps, front-end designs, and fun mini-games.<br>Help With: Debugging C/JavaScript code and fixing responsive CSS layouts.<br>Currently Learning: Data Structures, Databases (MySQL), and modern web development.<br>Ask Me About: HTML, CSS, JavaScript, C programming, or Free Fire strategies.<br>Fun Fact: I spend way too much time tweaking CSS animations until they feel just right.
 
