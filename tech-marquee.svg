@@ -1,1 +1,83 @@
+<svg width="760" height="210" viewBox="0 0 760 210" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#131922" />
+    </linearGradient>
+    <linearGradient id="strip1Grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#161b22" />
+      <stop offset="50%" stop-color="#1f2937" />
+      <stop offset="100%" stop-color="#161b22" />
+    </linearGradient>
+    <linearGradient id="strip2Grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="756" height="206" rx="12" />
+    </clipPath>
+  </defs>
 
+  <style>
+    .header-txt {
+      font-family: 'Courier New', monospace;
+      font-size: 12px;
+      font-weight: bold;
+      fill: #8b949e;
+      letter-spacing: 3px;
+    }
+    .marquee-ltr {
+      font-family: 'Courier New', monospace;
+      font-size: 15px;
+      font-weight: 800;
+      fill: #61dafb;
+      letter-spacing: 2px;
+      animation: scrollLTR 18s linear infinite;
+    }
+    .marquee-rtl {
+      font-family: 'Courier New', monospace;
+      font-size: 15px;
+      font-weight: 800;
+      fill: #f7df1e;
+      letter-spacing: 2px;
+      animation: scrollRTL 18s linear infinite;
+    }
+    @keyframes scrollLTR {
+      0% { transform: translateX(-680px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes scrollRTL {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-680px); }
+    }
+  </style>
+
+  <rect x="1" y="1" width="758" height="208" rx="12" fill="url(#bgGrad)" stroke="#30363d" stroke-width="1.5" />
+
+  <g clip-path="url(#cardClip)">
+    <path d="M 0 40 H 760 M 0 80 H 760 M 0 120 H 760 M 0 160 H 760" stroke="#61dafb" stroke-opacity="0.04" stroke-width="1" />
+    <text x="24" y="26" class="header-txt">// TECH_STACK &amp; LANGUAGES</text>
+
+    
+    <g transform="translate(380, 108) rotate(5)">
+      <rect x="-450" y="-21" width="900" height="42" fill="url(#strip1Grad)" stroke="#61dafb" stroke-opacity="0.45" stroke-width="1.2" />
+      <g class="marquee-ltr">
+        <text x="-380" y="5">C  •  C++  •  C#  •  JAVA  •  PYTHON  •  PHP  •  HTML5  •  CSS3  •  JAVASCRIPT  •  REACT  •  DJANGO  •  </text>
+        <text x="300" y="5">C  •  C++  •  C#  •  JAVA  •  PYTHON  •  PHP  •  HTML5  •  CSS3  •  JAVASCRIPT  •  REACT  •  DJANGO  •  </text>
+      </g>
+    </g>
+
+    
+    <g transform="translate(380, 108) rotate(-5)">
+      <rect x="-450" y="-21" width="900" height="42" fill="url(#strip2Grad)" stroke="#f7df1e" stroke-opacity="0.45" stroke-width="1.2" />
+      <g class="marquee-rtl">
+        <text x="-380" y="5">MYSQL  •  SQLITE  •  FIREBASE  •  GOOGLE CLOUD  •  VERCEL  •  NETLIFY  •  GIT  •  GITHUB  •  </text>
+        <text x="300" y="5">MYSQL  •  SQLITE  •  FIREBASE  •  GOOGLE CLOUD  •  VERCEL  •  NETLIFY  •  GIT  •  GITHUB  •  </text>
+      </g>
+    </g>
+
+    <rect x="0" y="0" width="45" height="210" fill="#0d1117" opacity="0.75" />
+    <rect x="715" y="0" width="45" height="210" fill="#0d1117" opacity="0.75" />
+  </g>
+</svg>
