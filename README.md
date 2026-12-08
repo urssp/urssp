@@ -22,3 +22,20 @@ About Me: Tech enthusiast & developer turning ideas into clean, interactive code
 [![](https://komarev.com/ghpvc/?username=urssp&icon=10&color=9)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+---
+
+### 🖥️ System Console
+
+```bash
+urssp@github:~$ cat status.json
+{
+  "status": "Building & Debugging",
+  "focus": ["Web Apps", "Mini-Games", "CSS Micro-Interactions"],
+  "coffee_to_code_ratio": "1:100",
+  "open_for_collab": true
+}
+urssp@github:~$ ./welcome_visitor.sh --interactive
+
+
+
+
