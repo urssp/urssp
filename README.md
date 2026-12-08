@@ -18,23 +18,23 @@ About Me: Tech enthusiast & developer turning ideas into clean, interactive code
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
 
----
-[![](https://komarev.com/ghpvc/?username=urssp&icon=10&color=9)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
 ---
 
-### 🖥️ System Console
-
-```bash
-urssp@github:~$ cat status.json
-{
-  "status": "Building & Debugging",
-  "focus": ["Web Apps", "Mini-Games", "CSS Micro-Interactions"],
-  "coffee_to_code_ratio": "1:100",
-  "open_for_collab": true
-}
-urssp@github:~$ ./welcome_visitor.sh --interactive
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <img src="./glitch-monitor.svg" alt="Glitch Monitor" /><br/>
+        <a href="https://visitcount.itsvg.in">
+          <img src="https://komarev.com/ghpvc/?username=urssp&label=%F0%9F%91%81%EF%B8%8F+TOTAL+VIEWS&color=0e75b6&style=for-the-badge" alt="urssp total views" />
+        </a>
+      </td>
+    </tr>
+  </table>
+  <code>🖥️ MONITOR_ID: URSSP-01 // STATUS: ACTIVE</code>
+</div>
 
 
 
