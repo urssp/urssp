@@ -32,20 +32,34 @@
 
 ----
 
-# 💫 About Me:
-About Me: Tech enthusiast & developer turning ideas into clean, interactive code.<br>Currently Working On: Building responsive web projects and sharpening core coding skills.<br>Collaborate On: Open-source web apps, front-end designs, and fun mini-games.<br>Help With: Debugging C/JavaScript code and fixing responsive CSS layouts.<br>Currently Learning: Data Structures, Databases (MySQL), and modern web development.<br>Ask Me About: HTML, CSS, JavaScript, C programming, or Free Fire strategies.<br>Fun Fact: I spend way too much time tweaking CSS animations until they feel just right.
+
+<div align="center">
+
+## ◤ 🌐 𝐂𝐨𝐧𝐧𝐞𝐜𝐭 & 𝐒𝐨𝐜𝐢𝐚𝐥𝐬 ◥
+
+<a href="https://www.instagram.com/ur_ssp" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-%40ur__ssp-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="38" alt="Instagram" />
+</a>
+&nbsp;&nbsp;
+<a href="https://t.me/ur_ssp" target="_blank">
+  <img src="https://img.shields.io/badge/Telegram-%40ur__ssp-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" height="38" alt="Telegram" />
+</a>
+&nbsp;&nbsp;
+<a href="https://www.snapchat.com/add/ur_ssp" target="_blank">
+  <img src="https://img.shields.io/badge/Snapchat-%40ur__ssp-FFFC00?style=for-the-badge&logo=snapchat&logoColor=black" height="38" alt="Snapchat" />
+</a>
+<br/><br/>
+<a href="https://www.facebook.com/urssp" target="_blank">
+  <img src="https://img.shields.io/badge/Facebook-urssp-1877F2?style=for-the-badge&logo=facebook&logoColor=white" height="38" alt="Facebook" />
+</a>
+&nbsp;&nbsp;
+<a href="https://urssp.github.io" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-urssp.github.io-0D1117?style=for-the-badge&logo=googlechrome&logoColor=61DAFB" height="38" alt="Portfolio" />
+</a>
+
+</div>
 
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/urssp) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ur_ssp) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shyamsundarprajapatidln@gmail.com) 
-
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=urssp&theme=onedark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-<br/>
-![](https://streak-stats.demolab.com/?user=urssp&theme=onedark&hide_border=false)<br/>
-<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=urssp&theme=onedark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 
 
