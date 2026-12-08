@@ -12,11 +12,6 @@
 
 ---
 
-<div align="center">
-  <img src="./stats-card.svg" alt="GitHub Stats" width="100%" />
-</div>
-
----
 
 <div align="center">
 
