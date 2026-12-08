@@ -63,8 +63,8 @@
     <g transform="translate(380, 108) rotate(5)">
       <rect x="-450" y="-21" width="900" height="42" fill="url(#strip1Grad)" stroke="#61dafb" stroke-opacity="0.45" stroke-width="1.2" />
       <g class="marquee-ltr">
-        <text x="-380" y="5">C  •  C++  •  C#  •  JAVA  •  PYTHON  •  PHP  •  HTML5  •  CSS3  •  JAVASCRIPT  •  REACT  •  DJANGO  •  </text>
-        <text x="300" y="5">C  •  C++  •  C#  •  JAVA  •  PYTHON  •  PHP  •  HTML5  •  CSS3  •  JAVASCRIPT  •  REACT  •  DJANGO  •  </text>
+        <text x="-380" y="5">   C  •  C++  •  C#  •  JAVA  •  PYTHON  •  PHP  •  HTML5  •  CSS3  •  JAVASCRIPT  •  REACT  •  DJANGO  •   </text>
+        <text x="300" y="5">   C  •  C++  •  C#  •  JAVA  •  PYTHON  •  PHP  •  HTML5  •  CSS3  •  JAVASCRIPT  •  REACT  •  DJANGO  •  </text>
       </g>
     </g>
 
@@ -72,8 +72,8 @@
     <g transform="translate(380, 108) rotate(-5)">
       <rect x="-450" y="-21" width="900" height="42" fill="url(#strip2Grad)" stroke="#f7df1e" stroke-opacity="0.45" stroke-width="1.2" />
       <g class="marquee-rtl">
-        <text x="-380" y="5">MYSQL  •  SQLITE  •  FIREBASE  •  GOOGLE CLOUD  •  VERCEL  •  NETLIFY  •  GIT  •  GITHUB  •  </text>
-        <text x="300" y="5">MYSQL  •  SQLITE  •  FIREBASE  •  GOOGLE CLOUD  •  VERCEL  •  NETLIFY  •  GIT  •  GITHUB  •  </text>
+        <text x="-380" y="5">    MYSQL  •  SQLITE  •  FIREBASE  •  GOOGLE CLOUD  •  VERCEL  •  NETLIFY  •  GIT  •  GITHUB  •    </text>
+        <text x="300" y="5">   MYSQL  •  SQLITE  •  FIREBASE  •  GOOGLE CLOUD  •  VERCEL  •  NETLIFY  •  GIT  •  GITHUB  •    </text>
       </g>
     </g>
 
